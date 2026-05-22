@@ -1,5 +1,5 @@
 object tom {
-    var energia = 137
+    var energia = 50
     method energia() = energia
 
     method velocidadMaxima() = 5 + energia/10
