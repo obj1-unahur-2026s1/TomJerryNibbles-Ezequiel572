@@ -1,17 +1,11 @@
 import tomJerryNibbles.*
 
-describe "Grupo de test" {
+test "tom empieza con velocidad 10" {
+  assert.equals(10, tom.velocidadMaxima())
+}
 
-  test "test 1" {
-    assert.equals(100, 50+50)
-  }
+test "tom come a jerry" {
+  tom.comerRaton(jerry)
 
-  test "test 3" {
-    assert.that(true)
-  }
-
-  test "test 4" {
-    assert.notThat(false)
-  }
-
+  assert.equals(15.2, tom.velocidadMaxima())
 }
